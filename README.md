@@ -21,8 +21,8 @@ The project includes:
 ## Dataset
 
 The dataset (`data-headlines.csv`) contains:
-- `headline` — news headline text
-- `date` — publication date of the article
+- `headline` - news headline text
+- `date` - publication date of the article
 
 The data spans political headlines from approximately 2020–2022 (depending on collection).
 
@@ -30,12 +30,12 @@ The data spans political headlines from approximately 2020–2022 (depending on 
 
 ## Technologies Used
 
-- Python 3
-- pandas — data manipulation
-- matplotlib — visualization
-- TextBlob — sentiment analysis
-- NLTK — stopword filtering
-- collections.Counter — word frequency analysis
+- Python 
+- pandas - data manipulation
+- matplotlib - visualization
+- TextBlob - sentiment analysis
+- NLTK - stopword filtering
+- collections.Counter - word frequency analysis
 
 ---
 
